@@ -1,1 +1,188 @@
+bash
 
+cat /mnt/user-data/outputs/woodworking_poster_canva.html
+Output
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Woodworking Club Poster</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Mono:wght@400;500&display=swap');
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:#111;display:flex;justify-content:center;padding:40px 20px;}
+.poster-wrap{width:680px;max-width:100%;}
+.poster{background:#1a1208;color:#f5e8c8;font-family:'DM Mono',monospace;position:relative;overflow:hidden;}
+.wood-grain{position:absolute;top:0;left:0;right:0;bottom:0;background-image:repeating-linear-gradient(92deg,transparent,transparent 3px,rgba(180,120,40,0.04) 3px,rgba(180,120,40,0.04) 6px),repeating-linear-gradient(88deg,transparent,transparent 8px,rgba(100,60,10,0.03) 8px,rgba(100,60,10,0.03) 10px);pointer-events:none;z-index:0;}
+.amber-stripe{position:absolute;top:0;left:0;width:8px;height:100%;background:#c97b2a;z-index:1;}
+.content{position:relative;z-index:2;padding:40px 36px 48px 52px;}
+.club-tag{font-size:10px;letter-spacing:0.25em;text-transform:uppercase;color:#c97b2a;font-weight:500;margin-bottom:8px;display:block;}
+.title{font-family:'Playfair Display',Georgia,serif;font-size:54px;font-weight:900;line-height:1.0;color:#f5e8c8;letter-spacing:-1px;margin-bottom:4px;}
+.title span{color:#c97b2a;}
+.subtitle{font-size:11px;letter-spacing:0.18em;color:#8a7455;text-transform:uppercase;margin-bottom:28px;}
+.divider{height:1px;background:linear-gradient(to right,#c97b2a,#c97b2a44,transparent);margin-bottom:24px;}
+.tagline{font-family:'Playfair Display',Georgia,serif;font-size:18px;font-style:italic;color:#d4b87a;margin-bottom:26px;line-height:1.4;}
+.section-label{font-size:9px;letter-spacing:0.3em;text-transform:uppercase;color:#c97b2a;font-weight:500;margin-bottom:12px;}
+.build-section{margin-bottom:26px;}
+.build-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.build-card{background:rgba(201,123,42,0.08);border:1px solid rgba(201,123,42,0.22);border-radius:4px;padding:14px;}
+.build-card.accent{background:rgba(201,123,42,0.14);border-color:rgba(201,123,42,0.38);}
+.build-category{font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#c97b2a;margin-bottom:6px;}
+.build-title{font-family:'Playfair Display',Georgia,serif;font-size:15px;color:#f5e8c8;font-weight:700;margin-bottom:6px;line-height:1.2;}
+.build-examples{font-size:10px;color:#8a7455;line-height:1.5;}
+.build-examples span{color:#c4a46e;font-weight:500;}
+.goals-strip{background:rgba(255,255,255,0.03);border:1px solid rgba(201,123,42,0.18);border-left:3px solid #c97b2a;border-radius:0 4px 4px 0;padding:16px 18px;margin-bottom:26px;}
+.goals-strip .section-label{margin-bottom:10px;}
+.goals-list{display:grid;grid-template-columns:1fr 1fr;gap:6px 20px;}
+.goal-item{font-size:11px;color:#c4a46e;padding-left:14px;position:relative;line-height:1.4;}
+.goal-item::before{content:'›';position:absolute;left:0;color:#c97b2a;font-size:13px;line-height:1.1;}
+.process-section{margin-bottom:26px;}
+.process-steps{display:flex;position:relative;}
+.process-steps::before{content:'';position:absolute;top:22px;left:22px;right:22px;height:1px;background:rgba(201,123,42,0.3);z-index:0;}
+.step{flex:1;text-align:center;position:relative;z-index:1;}
+.step-circle{width:44px;height:44px;border-radius:50%;background:#1a1208;border:2px solid #c97b2a;display:flex;align-items:center;justify-content:center;margin:0 auto 8px;font-family:'Playfair Display',Georgia,serif;font-size:16px;font-weight:700;color:#c97b2a;}
+.step-name{font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:#8a7455;margin-bottom:3px;}
+.step-desc{font-size:10px;color:#c4a46e;line-height:1.4;padding:0 2px;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:26px;}
+.info-block{background:rgba(255,255,255,0.03);border:1px solid rgba(201,123,42,0.15);border-radius:4px;padding:14px;}
+.bullet-list{list-style:none;padding:0;}
+.bullet-list li{font-size:11px;color:#c4a46e;padding:3px 0 3px 14px;position:relative;line-height:1.4;}
+.bullet-list li::before{content:'›';position:absolute;left:0;color:#c97b2a;font-size:13px;line-height:1.1;}
+.sponsors{display:flex;align-items:center;gap:20px;padding:14px 16px;background:rgba(201,123,42,0.08);border-top:2px solid #c97b2a;margin-bottom:24px;}
+.sponsor-label{font-size:9px;letter-spacing:0.25em;text-transform:uppercase;color:#c97b2a;white-space:nowrap;}
+.sponsor-names{font-size:12px;color:#c4a46e;}
+.bottom-banner{background:#c97b2a;padding:16px 52px;display:flex;align-items:center;justify-content:space-between;}
+.banner-text{font-family:'Playfair Display',Georgia,serif;font-size:20px;font-weight:700;color:#1a1208;font-style:italic;}
+.banner-sub{font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#5a3510;font-weight:500;}
+.corner-deco{position:absolute;top:18px;right:24px;font-size:72px;opacity:0.04;pointer-events:none;z-index:1;line-height:1;font-family:'Playfair Display',serif;font-weight:900;color:#c97b2a;}
+
+/* INTEREST FORM */
+.form-section{background:#130e04;border-top:3px solid #c97b2a;padding:36px 52px 40px 52px;}
+.form-header{margin-bottom:22px;}
+.form-title{font-family:'Playfair Display',Georgia,serif;font-size:28px;font-weight:900;color:#f5e8c8;margin-bottom:4px;}
+.form-title span{color:#c97b2a;}
+.form-sub{font-size:10px;color:#5a3d1a;letter-spacing:0.1em;}
+.form-divider{height:1px;background:linear-gradient(to right,#c97b2a,transparent);margin-bottom:22px;}
+.q-block{margin-bottom:20px;}
+.q-label{font-size:9px;letter-spacing:0.25em;text-transform:uppercase;color:#c97b2a;margin-bottom:6px;display:flex;align-items:center;gap:8px;}
+.edit-hint{color:#3a2510;font-style:italic;font-size:9px;}
+.q-text{font-size:13px;color:#f5e8c8;margin-bottom:8px;font-family:'DM Mono',monospace;border-bottom:1px dashed rgba(201,123,42,0.35);padding-bottom:3px;outline:none;cursor:text;}
+.q-text:focus{border-bottom-color:#c97b2a;}
+.answer-box{background:rgba(255,255,255,0.03);border:1px solid rgba(201,123,42,0.18);border-radius:3px;padding:10px 12px;font-size:11px;color:#3a2510;font-style:italic;min-height:36px;font-family:'DM Mono',monospace;}
+.answer-box.tall{min-height:64px;}
+.form-footer{font-size:9px;color:#3a2510;text-align:center;margin-top:20px;letter-spacing:0.12em;}
+</style>
+</head>
+<body>
+<div class="poster-wrap">
+<div class="poster">
+  <div class="wood-grain"></div>
+  <div class="amber-stripe"></div>
+  <div class="corner-deco">W</div>
+  <div class="content">
+    <span class="club-tag">Student Club, Engineering Wing</span>
+    <div class="title">Wood<span>working</span><br>Club</div>
+    <div class="subtitle">Build · Create · Leave a mark</div>
+    <div class="divider"></div>
+    <div class="tagline">"Make things that matter, for your school, your community, and yourself."</div>
+    <div class="build-section">
+      <div class="section-label">What we build and sell</div>
+      <div class="build-grid">
+        <div class="build-card accent">
+          <div class="build-category">For the school</div>
+          <div class="build-title">Furniture and fixtures</div>
+          <div class="build-examples"><span>Benches, tables, chairs</span> built for real use around campus. Students make it, the school keeps it.</div>
+        </div>
+        <div class="build-card accent">
+          <div class="build-category">For you to keep or sell</div>
+          <div class="build-title">Personal projects</div>
+          <div class="build-examples"><span>Shelves, stools, small furniture</span> you can take home, give as a gift, or sell for yourself.</div>
+        </div>
+        <div class="build-card">
+          <div class="build-category">For the community</div>
+          <div class="build-title">Real commissions</div>
+          <div class="build-examples"><span>Park benches, city builds, local businesses</span> like the Town Green Fountain benches in Alpharetta.</div>
+        </div>
+        <div class="build-card">
+          <div class="build-category">Problem solving</div>
+          <div class="build-title">Design challenges</div>
+          <div class="build-examples"><span>Find a real need, build a real fix</span> using the engineering design process.</div>
+        </div>
+      </div>
+    </div>
+    <div class="goals-strip">
+      <div class="section-label">Long-term goals</div>
+      <div class="goals-list">
+        <div class="goal-item">Build things people actually use</div>
+        <div class="goal-item">Work with local businesses and the city</div>
+        <div class="goal-item">Build up a real portfolio of finished work</div>
+        <div class="goal-item">Improve the school and community</div>
+        <div class="goal-item">Learn skills that carry beyond school</div>
+        <div class="goal-item">Make money from what you build</div>
+      </div>
+    </div>
+    <div class="process-section">
+      <div class="section-label">How we work, the engineering design process</div>
+      <div class="process-steps">
+        <div class="step"><div class="step-circle">1</div><div class="step-name">Define</div><div class="step-desc">Find a real problem</div></div>
+        <div class="step"><div class="step-circle">2</div><div class="step-name">Research</div><div class="step-desc">Gather ideas and info</div></div>
+        <div class="step"><div class="step-circle">3</div><div class="step-name">Design</div><div class="step-desc">Plan your solution</div></div>
+        <div class="step"><div class="step-circle">4</div><div class="step-name">Build</div><div class="step-desc">Make it with wood</div></div>
+        <div class="step"><div class="step-circle">5</div><div class="step-name">Test</div><div class="step-desc">Does it work?</div></div>
+        <div class="step"><div class="step-circle">6</div><div class="step-name">Improve</div><div class="step-desc">Fix and repeat</div></div>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="info-block">
+        <div class="section-label">How training works</div>
+        <ul class="bullet-list">
+          <li>New members get trained on each tool</li>
+          <li>Get checked off by a teacher or club leader</li>
+          <li>Laser cutting and CNC available too</li>
+          <li>Then start your own project</li>
+        </ul>
+      </div>
+      <div class="info-block">
+        <div class="section-label">Club events</div>
+        <ul class="bullet-list">
+          <li>See in-progress projects up close</li>
+          <li>Try the tools on scrap wood</li>
+          <li>Field day challenges like nail hammering races</li>
+          <li>Flex Friday workshops</li>
+        </ul>
+      </div>
+    </div>
+    <div class="sponsors">
+      <div class="sponsor-label">Sponsored by</div>
+      <div class="sponsor-names">Mr. Mobley and Mr. Rosen, Engineering Wing</div>
+    </div>
+  </div>
+  <div class="bottom-banner">
+    <div>
+      <div class="banner-text">Join the Woodworking Club</div>
+      <div class="banner-sub"><a href="https://forms.office.com/Pages/DesignPageV2.aspx?subpage=design&token=64a8402ea0a141d9bfbbb81af7ce9e18&id=mLHcDGmBcEu6n9p-O6cAwlzfaIA5sj5Cr6tfMhgeqF9UMUxEWjc4M1JVVUVaOE9WRzZLRlpCVlRFSC4u" target="_blank" style="color:#1a1208;text-decoration:underline;letter-spacing:0.15em;font-size:10px;font-family:'DM Mono',monospace;font-weight:600;">Fill out the interest form here</a></div>
+    </div>
+    <div style="font-size:26px;opacity:0.6;font-family:'Playfair Display',serif;font-weight:900;color:#1a1208;">WC</div>
+  </div>
+
+  <!-- INTEREST FORM -->
+  <div class="form-section">
+    <div class="form-header">
+      <div class="form-title">Are you <span>interested?</span></div>
+      <div class="form-sub">Takes less than a minute. Click any question to edit it.</div>
+    </div>
+    <div class="form-divider"></div>
+    <div style="text-align:center;margin-top:4px;margin-bottom:4px;">
+    <img src="data:image/png;base64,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tm8jfue+7fPu/T47F6jPdu4195n6VZniaRAAEEoGAQChZBAAEEoGAQChZBAAEEoGAQChZBAAEEoGAQChZBAAEKpxRbrPzuXNtG3cs6mt2KnN1qlztHPpe2pj+uzGPd+p+2jnbnLffXTW9612/m6c7fz/AyrfytMgACCUDAIAQskgACCUDAIAQskgACCUDAIAQskgACCUDAIAQskgACBU44r0zj3Q523U7jzOFX0Lp1NrsJXX7tyJ3mlqCXrngvzUYm/lc3euDFfsXCevmPq3rI+nQQBAKBkEAISSQQBAKBkEAISSQQBAKBkEAISSQQBAKBkEAISSQQBAqNKK9NQ+5tQq69Rrz6Z2k5+3jrpzY/rsxiXoG/d8n3ecd24BT52jvrt76nfjeb/PfTwNAgBCySAAIJQMAgBCySAAIJQMAgBCySAAIJQMAgBCySAAIJQMAgBCvb4+39Pf4YftXPs961v83PnOO/d8bzz7N27F7vzON15XO++js+ed3xvd+Mvfx9MgACCUDAIAQskgACCUDAIAQskgACCUDAIAQskgACCUDAIAQskgACDUx/QX+NN2LjL3fe7OHeGKvjPYtz8+tWB7497r1Jrzzr+o7zvfuCPcd03uPBoVfZ/7vH9TPA0CAELJIAAglAwCAELJIAAglAwCAELJIAAglAwCAELJIAAglAwCAEI1rkjv3Nbcued7tnOV9cYz2Pedp66rip3f+cZt650L1BU3btPvvJ5v/Ben8s43/j8NngYBAKFkEAAQSgYBAKFkEAAQSgYBAKFkEAAQSgYBAKFkEAAQSgYBAKFKK9J9O5U3LslObWtW9K0qT22JTh2risp1dXbj0nefqet56p37VtEr33lqgXrqXjjb+Qt8tvNbVXgaBACEkkEAQCgZBACEkkEAQCgZBACEkkEAQCgZBACEkkEAQCgZBACEKq1In924BH3j8mbfBnHF81ZZz25c3e27rqbeecqN19XZ1HG+caF45/8QUPncqb9o6gx6GgQAhJJBAEAoGQQAhJJBAEAoGQQAhJJBAEAoGQQAhJJBAEAoGQQAhGpckT67cfHT5+63c726Yucq687raupY9W2X79wQ3/mtpo5z5VhNrd47g7/yNAgACCWDAIBQMggACCWDAIBQMggACCWDAIBQMggACCWDAIBQMggACPX6+nw3vfXUnu9OU2uhO02t7qYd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Q3rjHnflHE39vc9bzu177dQ52nkWdpraid65Xt1n572wc1Pb0yAAIJQMAgBCySAAIJQMAgBCySAAIJQMAgBCySAAIJQMAgBCySAAINTYivSNpvapp3Y5b3xtn6nPrZja5O1z4zW583q+cft45z04tTE9tbfedxam7iNPgwCAUDIIAAglgwCAUDIIAAglgwCAUDIIAAglgwCAUDIIAAglgwCAUFakf0xll3NqaXTnkmzfSqkd4Z/63L6jcbZzR3jnfdR3jnb+vWc33r87fzf6TP29ngYBAKFkEAAQSgYBAKFkEAAQSgYBAKFkEAAQSgYBAKFkEAAQSgYBAKHGVqSft4B51rfYWzG1JNu3Fjq1bzu1IT61fH32vPN7NrXV3necb/x9nrpip+7fs6l78Mb/t8DTIAAglAwCAELJIAAglAwCAELJIAAglAwCAELJIAAglAwCAELJIAAgVOOK9M69yD5TS6NnN+7MTq2y9h2rKVOLrn3b1pXPndJ3NKb2uHeuKt94NHb+Kzl1h079PnsaBACEkkEAQCgZBACEkkEAQCgZBACEkkEAQCgZBACEkkEAQCgZBACEen19vqe/AwDAAE+DAIBQMggACCWDAIBQMggACCWDAIBQMggACCWDAIBQMggACCWDAIBQMggACCWDAIBQMggACCWDAIBQMggACCWDAIBQMggACCWDAIBQMggACCWDAIBQ/wPPtJnEvc7POQAAAABJRU5ErkJggg==" style="width:120px;height:120px;display:block;margin:0 auto 12px;border-radius:4px;" alt="QR Code to Interest Form"/>
+    <div style="font-size:9px;letter-spacing:0.15em;text-transform:uppercase;color:#5a3d1a;margin-bottom:14px;">Scan to fill out the interest form</div>
+      <a href="https://forms.office.com/Pages/DesignPageV2.aspx?subpage=design&token=64a8402ea0a141d9bfbbb81af7ce9e18&id=mLHcDGmBcEu6n9p-O6cAwlzfaIA5sj5Cr6tfMhgeqF9UMUxEWjc4M1JVVUVaOE9WRzZLRlpCVlRFSC4u" target="_blank" style="display:inline-block;background:#c97b2a;color:#1a1208;font-family:'DM Mono',monospace;font-size:11px;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;text-decoration:none;padding:12px 28px;border-radius:3px;">Fill Out the Interest Form</a>
+    </div>
+    <div class="form-footer" style="margin-top:16px;">Woodworking Club, Engineering Wing · Mr. Mobley and Mr. Rosen</div>
+  </div>
+
+</div>
+</div>
+</body>
+</html>
